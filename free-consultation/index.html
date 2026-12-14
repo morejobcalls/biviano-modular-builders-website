@@ -761,6 +761,29 @@
   </div>
 </section>
 
+<!-- 2026-12-14: Mike-on-camera video on the ad page (course lesson 08, audit walkthrough) -->
+<style>
+  .fc-video { background: #111110; padding: 72px 24px; }
+  .fc-video-inner { max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
+  .fc-video video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; display: block; border: 1px solid rgba(74,144,196,0.35); }
+  .fc-video .overline { color: #4A90C4; }
+  .fc-video h2 { font-family: 'Bebas Neue', 'Outfit', sans-serif; color: #fff; font-size: clamp(30px, 4vw, 44px); line-height: 1.02; margin: 10px 0 14px; }
+  .fc-video p { font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 16px; line-height: 1.7; color: rgba(255,255,255,0.65); }
+  @media (max-width: 760px) { .fc-video-inner { grid-template-columns: 1fr; gap: 22px; } .fc-video video { max-width: 100%; } .fc-video-copy { text-align: center; } }
+</style>
+<section class="fc-video" aria-label="Featured on South Shore Stuff">
+  <div class="fc-video-inner">
+    <video controls preload="metadata" playsinline poster="/photos/videos/south-shore-stuff-feature.jpg">
+      <source src="/photos/videos/south-shore-stuff-feature.mp4" type="video/mp4">
+    </video>
+    <div class="fc-video-copy">
+      <span class="overline">Featured On · South Shore Stuff</span>
+      <h2>Meet Mike.<br>See A Finished Build.</h2>
+      <p>"There's no way that you can tell me that you thought this was a modular house." South Shore Stuff, standing in front of one of Mike's finished builds in Scituate.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ═══════════════ 3 · PROOF ═══════════════ -->
 <section class="proof-section" aria-labelledby="proof-heading">
   <div class="proof-inner">
