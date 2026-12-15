@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Biviano Modular Builders — XML sitemap (organic SEO pages only).
-  Host: https://www.bivianomodularbuilders.com (www — must match the Search Console URL-prefix property).
+  Host: https://bivianomodularbuilders.com (www — must match the Search Console URL-prefix property).
   53 real SEO URLs: home, 5 core pages (why-modular, process, pricing, gallery, adu),
   14 town pages, 14 town/adu pages, 8 modular-vs-stick-built town articles + 1 pillar,
   financing, 8 guides.
@@ -20,7 +20,7 @@
 
   <!-- Homepage -->
   <url>
-    <loc>https://www.bivianomodularbuilders.com/</loc>
+    <loc>https://bivianomodularbuilders.com/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -28,25 +28,25 @@
 
   <!-- Core Pages -->
   <url>
-    <loc>https://www.bivianomodularbuilders.com/why-modular/</loc>
+    <loc>https://bivianomodularbuilders.com/why-modular/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/process/</loc>
+    <loc>https://bivianomodularbuilders.com/process/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/pricing/</loc>
+    <loc>https://bivianomodularbuilders.com/pricing/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/gallery/</loc>
+    <loc>https://bivianomodularbuilders.com/gallery/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -54,7 +54,7 @@
 
   <!-- ADU Landing Page -->
   <url>
-    <loc>https://www.bivianomodularbuilders.com/adu/</loc>
+    <loc>https://bivianomodularbuilders.com/adu/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -62,49 +62,43 @@
 
   <!-- Town Pages — Modular Home Service -->
   <url>
-    <loc>https://www.bivianomodularbuilders.com/marshfield/</loc>
+    <loc>https://bivianomodularbuilders.com/marshfield/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/scituate/</loc>
+    <loc>https://bivianomodularbuilders.com/scituate/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/humarock/</loc>
+    <loc>https://bivianomodularbuilders.com/humarock/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/duxbury/</loc>
+    <loc>https://bivianomodularbuilders.com/duxbury/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/hanover/</loc>
+    <loc>https://bivianomodularbuilders.com/hanover/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/pembroke/</loc>
+    <loc>https://bivianomodularbuilders.com/pembroke/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/norwell/</loc>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.bivianomodularbuilders.com/hingham/</loc>
+    <loc>https://bivianomodularbuilders.com/norwell/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -112,49 +106,43 @@
 
   <!-- Town Pages — ADU Service -->
   <url>
-    <loc>https://www.bivianomodularbuilders.com/marshfield/adu/</loc>
+    <loc>https://bivianomodularbuilders.com/marshfield/adu/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/scituate/adu/</loc>
+    <loc>https://bivianomodularbuilders.com/scituate/adu/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/humarock/adu/</loc>
+    <loc>https://bivianomodularbuilders.com/humarock/adu/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/duxbury/adu/</loc>
+    <loc>https://bivianomodularbuilders.com/duxbury/adu/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/hanover/adu/</loc>
+    <loc>https://bivianomodularbuilders.com/hanover/adu/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/pembroke/adu/</loc>
+    <loc>https://bivianomodularbuilders.com/pembroke/adu/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/norwell/adu/</loc>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.bivianomodularbuilders.com/hingham/adu/</loc>
+    <loc>https://bivianomodularbuilders.com/norwell/adu/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -163,13 +151,13 @@
 
   <!-- Cornerstone comparison + financing (added 2026-06-10) -->
   <url>
-    <loc>https://www.bivianomodularbuilders.com/modular-vs-stick-built/</loc>
+    <loc>https://bivianomodularbuilders.com/modular-vs-stick-built/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/financing/</loc>
+    <loc>https://bivianomodularbuilders.com/financing/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -181,49 +169,43 @@
 
   <!-- Town comparison articles (added 2026-06-10) -->
   <url>
-    <loc>https://www.bivianomodularbuilders.com/marshfield/modular-vs-stick-built/</loc>
+    <loc>https://bivianomodularbuilders.com/marshfield/modular-vs-stick-built/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/scituate/modular-vs-stick-built/</loc>
+    <loc>https://bivianomodularbuilders.com/scituate/modular-vs-stick-built/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/humarock/modular-vs-stick-built/</loc>
+    <loc>https://bivianomodularbuilders.com/humarock/modular-vs-stick-built/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/duxbury/modular-vs-stick-built/</loc>
+    <loc>https://bivianomodularbuilders.com/duxbury/modular-vs-stick-built/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/hanover/modular-vs-stick-built/</loc>
+    <loc>https://bivianomodularbuilders.com/hanover/modular-vs-stick-built/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/pembroke/modular-vs-stick-built/</loc>
+    <loc>https://bivianomodularbuilders.com/pembroke/modular-vs-stick-built/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/norwell/modular-vs-stick-built/</loc>
-    <lastmod>2026-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.bivianomodularbuilders.com/hingham/modular-vs-stick-built/</loc>
+    <loc>https://bivianomodularbuilders.com/norwell/modular-vs-stick-built/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -231,57 +213,63 @@
 
   <!-- Guides (added 2026-06-10) -->
   <url>
-    <loc>https://www.bivianomodularbuilders.com/guides/</loc>
+    <loc>https://bivianomodularbuilders.com/guides/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/guides/what-is-a-modular-home/</loc>
+    <loc>https://bivianomodularbuilders.com/guides/what-is-a-modular-home/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/guides/are-modular-homes-good-quality/</loc>
+    <loc>https://bivianomodularbuilders.com/guides/are-modular-homes-good-quality/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/guides/do-modular-homes-hold-their-value/</loc>
+    <loc>https://bivianomodularbuilders.com/guides/do-modular-homes-hold-their-value/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/guides/modular-home-permits-massachusetts/</loc>
+    <loc>https://bivianomodularbuilders.com/guides/modular-home-permits-massachusetts/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/guides/modular-home-foundation-types/</loc>
+    <loc>https://bivianomodularbuilders.com/guides/modular-home-foundation-types/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/guides/can-modular-homes-be-two-stories/</loc>
+    <loc>https://bivianomodularbuilders.com/guides/can-modular-homes-be-two-stories/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/guides/teardown-rebuild-modular-home-massachusetts/</loc>
+    <loc>https://bivianomodularbuilders.com/guides/teardown-rebuild-modular-home-massachusetts/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.bivianomodularbuilders.com/guides/modular-home-property-taxes-massachusetts/</loc>
+    <loc>https://bivianomodularbuilders.com/guides/modular-home-property-taxes-massachusetts/</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bivianomodularbuilders.com/custom-home-builder/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

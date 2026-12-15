@@ -22,10 +22,10 @@
    already set are never overwritten. Any error falls back to the original
    request.
 
-   SERVICE AREA = Mike's six towns (2026-12-01 call; the Modular v2 Land funnel
-   uses the same six): Marshfield, Duxbury, Pembroke, Scituate, Hanover,
-   Norwell, with their villages and ZIPs. Hingham, Hull, Kingston, Plymouth
-   and the rest are OUT. To add a town, add it to TOWNS (and its ZIPs).
+   SERVICE AREA (modular + ADU) = Mike's six towns plus Hull (Hull added
+   2026-12-14; decks stay six towns, no Hull): Marshfield, Duxbury, Pembroke,
+   Scituate, Hanover, Norwell, Hull, with their villages and ZIPs. Hingham,
+   Kingston, Plymouth and the rest are OUT. To add a town, add it to TOWNS (and its ZIPs).
    ═══════════════════════════════════════════════════════════════════════════ */
 (function (root) {
   'use strict';
@@ -37,9 +37,10 @@
     duxbury:    ['duxbury', 'south duxbury', 'island creek', 'ashdod', 'tarkiln'],
     hanover:    ['hanover', 'west hanover', 'hanover center', 'south hanover', 'north hanover'],
     pembroke:   ['pembroke', 'north pembroke', 'east pembroke', 'west pembroke', 'bryantville'],
-    norwell:    ['norwell', 'assinippi', 'accord', 'church hill', 'ridge hill', 'norwell center']
+    norwell:    ['norwell', 'assinippi', 'accord', 'church hill', 'ridge hill', 'norwell center'],
+    hull:       ['hull', 'nantasket', 'nantasket beach', 'pemberton', 'kenberma', 'allerton', 'point allerton']
   };
-  var ZIPS = ['02018', '02020', '02040', '02041', '02047', '02050', '02051', '02055', '02059', '02060',
+  var ZIPS = ['02018', '02020', '02040', '02041', '02045', '02047', '02050', '02051', '02055', '02059', '02060',
               '02061', '02065', '02066', '02327', '02331', '02332', '02339', '02358', '02359'];
   // Same town names exist in other states (Hanover NH, Pembroke NH, Marshfield VT, Duxbury VT, ...).
   var OTHER_STATE = /\b(nh|vt|me|ri|ct|ny|nj|pa|md|fl|new hampshire|vermont|maine|rhode island|connecticut|new york|new jersey|florida)\b/;
@@ -72,7 +73,7 @@
      neighborhood ("e.g. Humarock Beach Rd, River St"), so on a six-town page an
      answer like "River St" means "in this town", not "out of area". */
   var STREETY = /\b(st|street|rd|road|ave|avenue|ln|lane|dr|drive|way|path|ct|court|cir|circle|blvd|beach|area|pl|place|hill|hills|terrace|ter|pkwy|center|centre|village|harbor|neck|point|pond)\b/;
-  var TOWN_PAGE = /^\/(marshfield|scituate|humarock|duxbury|hanover|pembroke|norwell)(\/|$)/;
+  var TOWN_PAGE = /^\/(marshfield|scituate|humarock|duxbury|hanover|pembroke|norwell|hull)(\/|$)/;
 
   /* "In area" | "Out of area" | "Town not given" for whatever the visitor typed.
      pagePath (optional) is the page the form was on. */

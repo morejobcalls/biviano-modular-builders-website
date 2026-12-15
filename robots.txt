@@ -11,4 +11,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bivianomodularbuilders.com/sitemap.xml
+Sitemap: https://bivianomodularbuilders.com/sitemap.xml
