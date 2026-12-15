@@ -12,7 +12,7 @@ How Mike Biviano / Biviano Modular Builders sounds in every post, page, reply, a
 - Specific numbers ALWAYS: "8–12 weeks," "$250/sq ft," "$200,000–$300,000 saved" — never "faster," "cheaper," "significant savings."
 - Short sentences. Plain words. If a homeowner wouldn't say it on a job site, cut it.
 - Kill the trailer stigma with facts, not defensiveness: same MA code (780 CMR), permanent foundation, appraises like site-built.
-- Proof over claims: 4th generation, since the 1960s, 21 five-star reviews, BuildZoom 101, former Planning Board chair.
+- Proof over claims: 3rd generation, since the 1960s, 21 five-star reviews, BuildZoom 101, former Planning Board chair.
 - One CTA, stated plainly: free 60-minute consultation with a real cost breakdown. 8 slots a month.
 
 ## Never

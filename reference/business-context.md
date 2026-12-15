@@ -3,7 +3,7 @@
 The facts behind every piece of content. (Mirror of repo CLAUDE.md business section — update both together.)
 
 - **Brand:** Biviano Modular Builders (BMB), modular-only brand of Biviano General Contracting LLC
-- **Owner:** Mike Biviano Jr. — 4th-generation contractor, lifelong Marshfield MA resident, former Marshfield Planning Board chair
+- **Owner:** Mike Biviano Jr. — 3rd-generation contractor, lifelong Marshfield MA resident, former Marshfield Planning Board chair
 - **NAP:** Biviano Modular Builders · 2183 Ocean Street, Marshfield, MA 02050 · (617) 678-6446 · bivianomodularbuilders.com
 - **Offer:** custom modular homes in 8–12 weeks for ~25% less than stick-built; free 60-min design & budget consultation (8 slots/month); custom plans ~$2,500
 - **Pricing:** $250/sq ft vs $400–$600 stick-built locally → typical savings $200K–$300K

@@ -141,7 +141,7 @@ Build these at **campaign level on the two non-brand campaigns** (A Modular + AD
 | Gallery | `/gallery/` |
 | Free Consultation | `…/free-consultation/` |
 
-**Callouts (6):** 8–12 Week Build · 20–25% Less · 4th-Gen Family Builder · Licensed & Insured · One Builder Start-to-Finish · Free Design Consult
+**Callouts (6):** 8–12 Week Build · 20–25% Less · 3rd-Gen Family Builder · Licensed & Insured · One Builder Start-to-Finish · Free Design Consult
 
 **Structured snippets — Header "Service Catalog":** Custom Modular Homes · ADUs · Teardown & Rebuild · Coastal/Flood-Zone Builds
 

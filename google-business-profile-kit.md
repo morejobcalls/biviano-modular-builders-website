@@ -76,10 +76,10 @@ Categories are the #1 relevance lever — Google literally won't show you for "m
 Paste into "From the business" → Description. **Char count: 745** (Google limit 750). First 250 chars matter most (they show before "more"). Keyword-aware, not stuffed — reads like Mike.
 
 ```
-Biviano Modular Builders builds custom modular homes across the South Shore of Massachusetts — Marshfield, Scituate, Duxbury, Pembroke, Norwell, Hanover, and Hingham. We're a 4th-generation Marshfield family contractor, building here since the 1960s. Modular doesn't mean a trailer — these are fully custom homes built to the same code as stick-built, on permanent foundations, for about 25% less and in as little as 8–12 weeks instead of 12+ months. One team handles everything: design, permits, site work, foundation, the factory build, the crane set, and all the finish work. Mike Biviano — a former Marshfield Planning Board chair — manages every detail himself. Licensed, bonded, and insured. Call for a free design and budget consultation.
+Biviano Modular Builders builds custom modular homes across the South Shore of Massachusetts — Marshfield, Scituate, Duxbury, Pembroke, Norwell, Hanover, and Hingham. We're a 3rd-generation Marshfield family contractor, building here since the 1960s. Modular doesn't mean a trailer — these are fully custom homes built to the same code as stick-built, on permanent foundations, for about 25% less and in as little as 8–12 weeks instead of 12+ months. One team handles everything: design, permits, site work, foundation, the factory build, the crane set, and all the finish work. Mike Biviano — a former Marshfield Planning Board chair — manages every detail himself. Licensed, bonded, and insured. Call for a free design and budget consultation.
 ```
 
-**Editing notes:** keeps the core proof (4th-gen, 1960s, 8–12 weeks, ~25% less / $250 per sq ft, code-built, permanent foundation, one team, free consult). Town names front-loaded for relevance. No emojis, no ALL-CAPS, no URLs (Google strips/penalizes URLs in the description).
+**Editing notes:** keeps the core proof (3rd-gen, 1960s, 8–12 weeks, ~25% less / $250 per sq ft, code-built, permanent foundation, one team, free consult). Town names front-loaded for relevance. No emojis, no ALL-CAPS, no URLs (Google strips/penalizes URLs in the description).
 
 ---
 
@@ -106,7 +106,7 @@ Set every applicable attribute (they show as badges + feed relevance). Check the
 
 **Accessibility / From the business:**
 - ✅ **Identifies as veteran-owned** — *only if true; confirm with Mike. Leave off if not.*
-- ✅ **Family-owned** (true — 4th generation)
+- ✅ **Family-owned** (true — 3rd generation)
 - ✅ **Locally owned & operated**
 
 **Service options:**
@@ -172,7 +172,7 @@ Posts expire visually after ~7 days for "What's new" but keep contributing fresh
 
 **POST 1 — Offer (lead)**
 > **Title/hook:** Free modular home design & budget consultation — South Shore
-> **Body:** Thinking about building? Sit down with Mike Biviano — a 4th-generation Marshfield builder — for a free, no-pressure consultation. We'll scope your custom modular home, walk through real numbers, and map your timeline. Custom homes for about 25% less than stick-built, in as little as 8–12 weeks. Marshfield, Scituate, Duxbury, Pembroke, Norwell, Hanover, Hingham.
+> **Body:** Thinking about building? Sit down with Mike Biviano — a 3rd-generation Marshfield builder — for a free, no-pressure consultation. We'll scope your custom modular home, walk through real numbers, and map your timeline. Custom homes for about 25% less than stick-built, in as little as 8–12 weeks. Marshfield, Scituate, Duxbury, Pembroke, Norwell, Hanover, Hingham.
 > **Button:** Book → `https://bivianomodularbuilders.com/free-consultation/`
 > **Photo:** `finished-3story-coastal-modular.jpg`
 
@@ -196,7 +196,7 @@ Posts expire visually after ~7 days for "What's new" but keep contributing fresh
 
 **POST 5 — Trust / local authority**
 > **Hook:** Built here since the 1960s. We know every inspector by name.
-> **Body:** Biviano is a 4th-generation Marshfield family. Mike is a former Marshfield Planning Board chair — so when it's time to pull permits and pass inspection, you've got someone who knows the local boards and does it right. Licensed, bonded, and insured, with a wall of 5-star reviews from your neighbors. When you build with us, you're hiring a contractor for life.
+> **Body:** Biviano is a 3rd-generation Marshfield family. Mike is a former Marshfield Planning Board chair — so when it's time to pull permits and pass inspection, you've got someone who knows the local boards and does it right. Licensed, bonded, and insured, with a wall of 5-star reviews from your neighbors. When you build with us, you're hiring a contractor for life.
 > **Button:** Read reviews → *[your Google review link / leave-a-review short link, see §9]*
 > **Photo:** `mike-and-dad-jobsite.jpg`
 

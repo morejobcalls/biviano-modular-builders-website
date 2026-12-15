@@ -66,7 +66,7 @@
 ### Copy / pricing locked in
 - Per-sqft anchor is **$250 across the entire site** (was inconsistent before — some $300, some $250). Derived dollar amounts and savings ranges updated to match (e.g. 3,000 sqft @ $250 = $750K; "25% less than stick-built" → "38% less").
 - Planning Board references stripped from every page (Mike doesn't want this in marketing).
-- Replaced with: "40+ years local experience", "knows every inspector personally", "lifelong Marshfield resident", "4th-generation contractor".
+- Replaced with: "40+ years local experience", "knows every inspector personally", "lifelong Marshfield resident", "3rd-generation contractor".
 - Foundation language: "wood-driven piles in flood zones or poured concrete on standard lots".
 - Service area footers: Duxbury · Norwell · Hingham · Humarock (Kingston + Hull removed).
 - **"BMB Guarantee — we pay your rent" language removed** from pricing/, why-modular/, CLAUDE.md, and the workbook (Mike does NOT guarantee that).

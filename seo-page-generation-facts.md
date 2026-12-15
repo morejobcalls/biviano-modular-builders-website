@@ -13,7 +13,7 @@
 
 ## Business facts (use exactly — never invent numbers)
 - Brand: Biviano Modular Builders (BMB), modular brand of Biviano General Contracting LLC
-- Mike Biviano Jr., 4th-generation contractor, lifelong Marshfield MA resident, family building on the South Shore since the 1960s, 40+ years
+- Mike Biviano Jr., 3rd-generation contractor, lifelong Marshfield MA resident, family building on the South Shore since the 1960s, 40+ years
 - Former Marshfield Planning Board Chair
 - Address: 2183 Ocean Street, Marshfield, MA 02050 · Phone (617) 678-6446 · tel:+16176786446 · email mbiviano@hotmail.com
 - Pitch: custom dream home in 8–12 weeks for ~25% less than stick-built

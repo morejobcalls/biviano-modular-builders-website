@@ -45,7 +45,7 @@ Hey {{contact.first_name}} — Mike here. It was a pleasure building your home. 
 3. Wait 2 days → **Email** → template **BMB — Reviews 1 — How Did We Do (Day 2)** · From Name `Mike Biviano`
 4. Wait 4 days → **SMS 2 (Day 6)** — paste:
 ```
-Hey {{contact.first_name}}, Mike again. If you've got 30 seconds, a quick Google review helps the next South Shore family find us: {{ custom_values.bmb_google_review_link }} It means the world to a 4th-generation family business. — Mike
+Hey {{contact.first_name}}, Mike again. If you've got 30 seconds, a quick Google review helps the next South Shore family find us: {{ custom_values.bmb_google_review_link }} It means the world to a 3rd-generation family business. — Mike
 ```
 5. Wait 4 days → **Email** → template **BMB — Reviews 3 — Direct Ask (Day 10)**
 6. Wait 11 days → **Email** → template **BMB — Reviews 4 — Last Call (Day 21)**

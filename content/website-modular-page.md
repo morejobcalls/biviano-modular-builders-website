@@ -121,7 +121,7 @@ Source: /about and /community-involvement pages
 - Family in Marshfield's building and real estate community since the 1960s
 - Served multiple terms as an elected official on the Marshfield Planning Board
 - Deep familiarity with local zoning, conservation, coastal building, and regulatory processes
-- Fourth-generation builder with 40+ years of continuous operation
+- Third-generation builder with 40+ years of continuous operation
 
 ### Mike's Core Values (direct quote from site)
 "Respect, Fairness, Honesty, Quality & Pride in our work." — Michael Biviano Jr.

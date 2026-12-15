@@ -54,7 +54,7 @@ Marshfield MA · Scituate MA · Duxbury MA · Pembroke MA · Norwell MA · Hanov
 Menu → **Edit profile → Business information → About → Description** → paste exactly:
 
 ```
-Biviano Modular Builders builds custom modular homes across the South Shore of Massachusetts — Marshfield, Scituate, Duxbury, Pembroke, Norwell, Hanover, and Hingham. We're a 4th-generation Marshfield family contractor, building here since the 1960s. Modular doesn't mean a trailer — these are fully custom homes built to the same code as stick-built, on permanent foundations, for about 25% less and in as little as 8–12 weeks instead of 12+ months. One team handles everything: design, permits, site work, foundation, the factory build, the crane set, and all the finish work. Mike Biviano — a former Marshfield Planning Board chair — manages every detail himself. Licensed, bonded, and insured. Call for a free design and budget consultation.
+Biviano Modular Builders builds custom modular homes across the South Shore of Massachusetts — Marshfield, Scituate, Duxbury, Pembroke, Norwell, Hanover, and Hingham. We're a 3rd-generation Marshfield family contractor, building here since the 1960s. Modular doesn't mean a trailer — these are fully custom homes built to the same code as stick-built, on permanent foundations, for about 25% less and in as little as 8–12 weeks instead of 12+ months. One team handles everything: design, permits, site work, foundation, the factory build, the crane set, and all the finish work. Mike Biviano — a former Marshfield Planning Board chair — manages every detail himself. Licensed, bonded, and insured. Call for a free design and budget consultation.
 ```
 
 ---
@@ -97,7 +97,7 @@ Add any others Google suggests that are genuinely true. Skip anything you wouldn
 **Hours:** set your real working hours (e.g., Mon–Fri 7:00 AM–5:00 PM, Sat by appointment). Don't list 24/7 unless calls actually get answered 24/7.
 
 **Attributes** (Edit profile → More): check everything that's true —
-- Family-owned ✓ (4 generations — say yes)
+- Family-owned ✓ (3 generations — say yes)
 - Locally owned & operated ✓
 - Online estimates ✓
 - Appointment required ✓

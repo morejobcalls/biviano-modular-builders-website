@@ -33,7 +33,7 @@ COPY DECISIONS LOCKED IN
 - Planning Board references stripped from every page (per your call)
 - Replaced with: "40+ years local experience," "knows every
   inspector personally," "lifelong Marshfield resident,"
-  "4th-generation contractor"
+  "3rd-generation contractor"
 - Foundation language: "wood-driven piles in flood zones or poured
   concrete on standard lots"
 - Service area footers: Duxbury · Norwell · Hingham · Humarock

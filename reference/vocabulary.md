@@ -11,7 +11,7 @@ Words and phrases BMB uses (and the ones it never uses).
 - "set day" / "crane day" / "craned into place in one day"
 - "real numbers" / "a full cost breakdown" / "we'll tell you straight what it costs and how fast"
 - "your lot, your layout, your home"
-- "4th-generation Marshfield family" / "building here since the 1960s"
+- "3rd-generation Marshfield family" / "building here since the 1960s"
 - "every inspector knows Mike" (Marshfield ONLY — for other towns: "40+ years working with South Shore building departments")
 - "move-in ready in 8–12 weeks"
 - "keep $200,000–$300,000 of your own money"

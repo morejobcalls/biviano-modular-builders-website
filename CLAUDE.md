@@ -19,7 +19,7 @@
 - $300/sq ft vs $400+ stick-built  
 - 8–12 week build time vs 12–15 months  
 - One GC handles everything: design, permits, foundation, factory build, crane, finish work, inspection  
-- 4th-generation family contractor, South Shore MA since the 1960s  
+- 3rd-generation family contractor, South Shore MA since the 1960s  
 - Serving: Marshfield, Scituate, Duxbury, Hanover, Pembroke, Norwell, Hingham, Humarock, Plymouth County  
 
 **Core mechanism:** "The 12-Week Dream Home System" — factory precision + site prep happen simultaneously, eliminating weather delays and contractor chaos.
@@ -320,7 +320,7 @@ Any element with class `reveal` will fade-in-up on scroll. Add this CSS to new p
 | Design plan cost (BMB) | ~$2,500 |
 | Stick-built arch plans | $20,000–$30,000 |
 | Reviews | 21 five-star reviews |
-| Experience | 40+ years, 4th generation |
+| Experience | 40+ years, 3rd generation |
 
 ## Top Objections to Address in Copy
 
