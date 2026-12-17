@@ -2750,6 +2750,10 @@
             foundation_cost: String(FOUNDATION),
             deck_cost: String(DECK),
             estimate_total: String(totalEstimate),
+            // Display copies with commas, for the estimate email and Mike's text
+            square_footage_display: sf ? sf.toLocaleString('en-US') : '',
+            home_cost_display: '$' + homeCost.toLocaleString('en-US'),
+            estimate_total_display: '$' + totalEstimate.toLocaleString('en-US'),
             bmb_source: 'Calculator',
             source: 'BMB Website — Pricing Calculator',
             tags: 'bmb-website,pricing-calculator',
