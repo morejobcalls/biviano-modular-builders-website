@@ -1980,6 +1980,9 @@
             <p><strong>We received your information.</strong> Your estimate will arrive at <strong id="calcConfirmEmail">your email</strong> within a few minutes — often immediately.</p>
             <p class="calc-hint" style="margin-top: 12px; display: block;">If you don't see it, check spam or promotions. <strong style="color:rgba(255,255,255,0.5);">Reminder:</strong> Land, utilities, septic/sewer, driveway, and permitting are not included in this estimate.</p>
           </div>
+          <div id="calcOutOfArea" class="calc-confirm-box" style="display:none; margin-top:14px;">
+            <p><strong>One honest note:</strong> Mike builds modular homes only in Marshfield, Scituate, Humarock, Duxbury, Hanover, Pembroke, Norwell and Hull, so we can't build in <span id="calcOaTown">your town</span>. Your estimate is still a good guide for budgeting with a builder near you.</p>
+          </div>
           <div class="calc-confirm-cta">
             <a href="#consult" class="btn-primary">Schedule a Free Consultation →</a>
           </div>
@@ -2584,6 +2587,7 @@
 
     /* ── Estimate Calculator ── */
     (function () {
+      const SERVICE_TOWNS = ['Marshfield','Scituate','Humarock','Duxbury','Hanover','Pembroke','Norwell','Hull'];
       const CALC_WEBHOOK = 'https://services.leadconnectorhq.com/hooks/zPo4vLlEjjXCflgDSXlI/webhook-trigger/008d0857-3a29-435c-9f1d-09abac2ca68a';
       const RATE_PER_SF = 250;
       const FOUNDATION = 70000;
@@ -2761,24 +2765,39 @@
             submitted_at: new Date().toISOString()
           };
 
-          $('calcConfirmEmail').textContent = email;
-          showStep(4);
-
+          // Save on the device, send with keepalive (finishes even after we move on),
+          // then: Mike's towns -> /design-meeting/ booking page; anywhere else -> stay here.
+          const inArea = SERVICE_TOWNS.indexOf(selectedTown) > -1;
+          let sendOk = true;
           try {
-            await fetch(CALC_WEBHOOK, {
-              method: 'POST',
-              mode: 'no-cors',
+            if (window.bmbSendEstimate) sendOk = (await window.bmbSendEstimate(payload, 4000)) !== false;
+            else await fetch(CALC_WEBHOOK, { method: 'POST', mode: 'no-cors', keepalive: true,
               headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-              body: new URLSearchParams(payload).toString()
-            });
-          } catch (_) { /* silent */ } finally {
-            submitBtn.disabled = false;
-            submitBtn.textContent = 'Send My Estimate →';
+              body: new URLSearchParams(payload).toString() });
+          } catch (_) { sendOk = false; }
+
+          if (inArea) {
+            try {
+              sessionStorage.setItem('bmb_estimate', JSON.stringify({
+                first_name: firstName, last_name: lastName, email, phone: usDigits(phone),
+                town, sf: payload.square_footage_display, total: payload.estimate_total_display, sent: sendOk
+              }));
+            } catch (_) {}
+            location.href = '/design-meeting/';
+            return;
           }
+
+          $('calcConfirmEmail').textContent = email;
+          const oa = $('calcOutOfArea'); if (oa) { $('calcOaTown').textContent = town; oa.style.display = 'block'; }
+          const cta = document.querySelector('#cStep4 .calc-confirm-cta'); if (cta) cta.style.display = 'none';
+          showStep(4);
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send My Estimate →';
         });
       }
     })();
   </script>
 
+  <script src="/js/estimate-queue.js"></script>
 </body>
 </html>

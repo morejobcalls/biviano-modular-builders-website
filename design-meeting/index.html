@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ═══════════════════════════════════════════════════════════
+       GLOBAL TAG — GA4 G-GW5Z0VVDEC · Google Ads AW-16742219835
+       (Spencer: swap AW-16742219835 after creating conversion actions)
+       ═══════════════════════════════════════════════════════════ -->
+  <!-- 1. Consent Mode v2 — DEFAULT (runs BEFORE gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage':         'granted',
+      'analytics_storage':  'granted',
+      'ad_user_data':       'granted',
+      'ad_personalization': 'granted'
+    });
+    // EEA NOTE: add a region:['EEA'] default-denied line + CMP banner if EEA traffic is ever run.
+  </script>
+  <!-- 2. Google tag library (serves GA4 + Ads) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GW5Z0VVDEC"></script>
+  <!-- 3. Init GA4 + Google Ads + Enhanced Conversions -->
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-GW5Z0VVDEC');
+    gtag('config', 'AW-16742219835', { 'allow_enhanced_conversions': true });
+  </script>
+
+  <!-- SEO & META — PAID LP FLOW (noindex) -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,follow">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#4A90C4">
+
+  <title>Your Estimate Is On Its Way | Free Design &amp; Pricing Meeting | Biviano Modular Builders</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Trimmed to variants this page actually uses (no Libre Baskerville here; Outfit 200/500 unused).
+       Loaded async (media=print swap) so font CSS never blocks first paint. -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400&display=swap" rel="stylesheet"></noscript>
+
+  <style>
+    :root {
+      --coal:        #111110;
+      --coal-mid:    #1C1C1A;
+      --coal-light:  #2A2A27;
+      --stone:       #8C7B6B;
+      --stone-light: #BBA898;
+      --blue:        #4A90C4;
+      --blue-mid:    #3A7EBF;
+      --blue-pale:   rgba(74,144,196,0.12);
+      --white:       #FFFFFF;
+      --rule-dark:   rgba(255,255,255,0.07);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: var(--coal);
+      color: var(--white);
+      overflow-x: hidden;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── Minimal nav ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 56px; height: 88px;
+      background: rgba(17,17,16,0.96);
+      border-bottom: 1px solid var(--rule-dark);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+    .nav-crest-img { height: 66px; width: auto; }
+    .nav-name { font-family: 'Bebas Neue', sans-serif; font-size: 27px; letter-spacing: 0.12em; color: var(--white); line-height: 1; }
+    .nav-sub { font-family: 'Outfit', sans-serif; font-size: 9px; font-weight: 300; letter-spacing: 0.28em; color: var(--blue); text-transform: uppercase; margin-top: 2px; }
+    .nav-phone {
+      font-family: 'Bebas Neue', sans-serif; font-size: 18px; letter-spacing: 0.1em;
+      color: var(--white); text-decoration: none; display: flex; align-items: center; gap: 8px;
+      transition: color 0.25s ease;
+    }
+    .nav-phone:hover { color: var(--blue); }
+    .nav-phone-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--blue); display: inline-block; }
+
+    /* ── Booking shell ── */
+    .bk-wrap { flex: 1; padding: 124px 24px 110px; }
+    .bk-inner { max-width: 920px; margin: 0 auto; }
+    .bk-head { text-align: center; margin-bottom: 32px; }
+    .overline {
+      display: inline-block;
+      font-family: 'Outfit', sans-serif; font-size: 11px; letter-spacing: 0.28em;
+      text-transform: uppercase; color: var(--blue); font-weight: 400; margin-bottom: 16px;
+    }
+    .bk-h1 {
+      font-family: 'Bebas Neue', sans-serif; font-size: clamp(38px, 6vw, 60px);
+      line-height: 0.98; letter-spacing: 0.015em; color: var(--white); margin-bottom: 18px;
+    }
+    .bk-h1 .em { color: var(--blue); }
+    .bk-sub {
+      font-family: 'Outfit', sans-serif; font-size: 16px; line-height: 1.7; font-weight: 300;
+      color: rgba(255,255,255,0.58); max-width: 580px; margin: 0 auto;
+    }
+    .bk-sub strong { color: var(--stone-light); font-weight: 400; }
+
+    /* ── Calendar card ── */
+    .bk-cal {
+      background: var(--coal-mid);
+      border: 1px solid var(--rule-dark);
+      border-top: 2px solid var(--blue);
+      padding: 14px;
+      margin-top: 8px;
+    }
+    .bk-cal iframe { width: 100%; min-height: 720px; border: none; overflow: hidden; display: block; }
+
+    .bk-fallback {
+      text-align: center; margin-top: 28px;
+      font-family: 'Outfit', sans-serif; font-size: 14px; font-weight: 300;
+      color: rgba(255,255,255,0.45);
+    }
+    .bk-fallback a { color: var(--blue); text-decoration: none; font-weight: 400; }
+    .bk-fallback a:hover { text-decoration: underline; }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--coal-mid); border-top: 1px solid var(--rule-dark);
+      padding: 36px 56px; text-align: center;
+    }
+    .footer-copy { font-family: 'Outfit', sans-serif; font-size: 11px; font-weight: 300; color: rgba(255,255,255,0.2); }
+    .footer-lic { font-family: 'Bebas Neue', sans-serif; font-size: 11px; letter-spacing: 0.18em; color: rgba(74,144,196,0.32); margin-top: 8px; }
+
+    /* ── Sticky mobile click-to-call ── */
+    .sticky-call {
+      display: none;
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 200;
+      background: var(--blue); color: var(--coal);
+      text-align: center; text-decoration: none;
+      font-family: 'Bebas Neue', sans-serif; font-size: 18px; letter-spacing: 0.12em;
+      padding: 16px; box-shadow: 0 -4px 20px rgba(0,0,0,0.4);
+    }
+
+    @media (max-width: 900px) {
+      nav { padding: 0 20px; height: 72px; }
+      .nav-crest-img { height: 50px; }
+      .nav-name { font-size: 22px; }
+      .nav-phone { font-size: 0; gap: 0; }
+      .nav-phone .nav-phone-dot { width: 9px; height: 9px; }
+      .nav-phone::after { content: 'Call'; font-size: 15px; margin-left: 8px; }
+      .bk-wrap { padding: 100px 14px 110px; }
+      .bk-cal { padding: 8px; }
+      footer { padding: 32px 24px 96px; }
+      .sticky-call { display: block; }
+    }
+
+    /* ── Estimator hand-off blocks ── */
+    .dm-sent { max-width: 720px; margin: 0 auto 30px; background: rgba(74,144,196,0.10); border: 1px solid rgba(74,144,196,0.35);
+      padding: 16px 20px; font-family: 'Outfit', sans-serif; font-size: 15px; line-height: 1.6; color: rgba(255,255,255,0.82); text-align: center; }
+    .dm-sent strong { color: var(--white); font-weight: 500; }
+    .dm-sent .dm-small { display: block; font-size: 13px; color: rgba(255,255,255,0.5); margin-top: 4px; }
+    .dm-ball { font-family: 'Outfit', sans-serif; font-size: 15px; color: rgba(255,255,255,0.7); text-align: center; margin: -14px 0 26px; }
+    .dm-ball strong { color: var(--stone-light); font-weight: 500; }
+    .dm-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 820px; margin: 0 auto 40px; }
+    .dm-col { background: var(--coal-mid); border: 1px solid var(--rule-dark); padding: 20px 22px; }
+    .dm-col.dm-win { border-top: 2px solid var(--blue); }
+    .dm-col h3 { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 0.04em; color: var(--white); margin-bottom: 12px; font-weight: 400; }
+    .dm-col h3 span { color: var(--blue); }
+    .dm-col ul { list-style: none; padding: 0; margin: 0; }
+    .dm-col li { font-family: 'Outfit', sans-serif; font-size: 14.5px; line-height: 1.55; font-weight: 300; color: rgba(255,255,255,0.62); padding: 6px 0 6px 22px; position: relative; }
+    .dm-col li::before { content: '–'; position: absolute; left: 4px; color: rgba(255,255,255,0.3); }
+    .dm-col.dm-win li { color: rgba(255,255,255,0.85); }
+    .dm-col.dm-win li::before { content: '✓'; color: var(--blue); }
+    .dm-calhead { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 0.03em; color: var(--white); text-align: center; margin-bottom: 4px; }
+    .dm-calsub { font-family: 'Outfit', sans-serif; font-size: 14px; color: rgba(255,255,255,0.5); text-align: center; margin-bottom: 16px; }
+    .dm-hidden { display: none; }
+    @media (max-width: 700px) { .dm-compare { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <!-- ── Nav (minimal — logo + call) ── -->
+  <nav role="navigation" aria-label="Main navigation">
+    <a href="/" class="nav-logo" aria-label="Biviano Modular Builders — home">
+      <img src="/logo-crest.png" class="nav-crest-img" alt="" aria-hidden="true">
+      <div>
+        <div class="nav-name">Biviano</div>
+        <div class="nav-sub">Modular Builders</div>
+      </div>
+    </a>
+    <a href="tel:+16176786446" class="nav-phone" onclick="return firePhoneConversion();" aria-label="Call (617) 678-6446">
+      <span class="nav-phone-dot" aria-hidden="true"></span>(617) 678-6446
+    </a>
+  </nav>
+
+  <main class="bk-wrap">
+    <div class="bk-inner">
+      <div class="dm-sent dm-hidden" id="dm-sent">
+        ✓ <strong>Your estimate is on its way to <span id="dm-email">your inbox</span>.</strong>
+        <span class="dm-small">It usually lands within a few minutes. Check spam or promotions if you don't see it.</span>
+      </div>
+
+      <div class="bk-head">
+        <span class="overline">Next step · Free design &amp; pricing meeting</span>
+        <h1 class="bk-h1">Want the real number<br><span class="em">for your lot?</span></h1>
+        <p class="bk-sub">The calculator gives you a ballpark from our standard rate. A free design and pricing meeting with Mike gets you <strong>real numbers for your lot and your plans.</strong></p>
+      </div>
+
+      <p class="dm-ball dm-hidden" id="dm-ball">Your ballpark: <strong id="dm-total"></strong> <span id="dm-size"></span></p>
+
+      <div class="dm-compare">
+        <div class="dm-col">
+          <h3>The ballpark <span style="color:rgba(255,255,255,0.4)">(done)</span></h3>
+          <ul>
+            <li>Standard rate times square feet</li>
+            <li>No layout</li>
+            <li>Guessing at foundation, septic and site work</li>
+          </ul>
+        </div>
+        <div class="dm-col dm-win">
+          <h3>Design &amp; pricing meeting <span>(free)</span></h3>
+          <ul>
+            <li>Real pricing for your lot and your plans</li>
+            <li>What fits your lot, and how it can look</li>
+            <li>Foundation, septic and site work talked through</li>
+            <li>Bring any plans or ideas. Any design can be built modular</li>
+            <li>30 minutes with Mike, no pressure</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="dm-calhead">Pick a time with Mike</div>
+      <p class="dm-calsub" id="dm-calsub">30 minutes, no obligation.</p>
+
+      <!-- ── GHL booking widget — "Dream Home Design Consultation" calendar ── -->
+      <div class="bk-cal">
+        <iframe
+          src="https://api.leadconnectorhq.com/widget/booking/Etmy63E6UqSrqYIvahIN"
+          style="width:100%;border:none;overflow:hidden;"
+          scrolling="no"
+          id="Etmy63E6UqSrqYIvahIN_1734300000000"
+          title="Book your free design and pricing meeting with Mike">
+        </iframe>
+      </div>
+
+      <p class="bk-fallback">Calendar not loading? Call Mike directly at
+        <a href="tel:+16176786446" onclick="return firePhoneConversion();">(617) 678-6446</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-copy">© 2025 Biviano General Contracting LLC. All rights reserved. &nbsp;·&nbsp; Marshfield, MA 02050 &nbsp;·&nbsp; Marketing by <a href="https://morejobcalls.com/" target="_blank" rel="nofollow noopener">MoreJobCalls.com</a></div>
+    <div class="footer-lic">MA HIC Reg. #181337 · MA CSL #CS-108728 &nbsp;·&nbsp; HIC Registered &nbsp;·&nbsp; Licensed · Bonded · Insured</div>
+  </footer>
+
+  <!-- ── Sticky mobile click-to-call ── -->
+  <a href="tel:+16176786446" class="sticky-call" onclick="return firePhoneConversion();">📞 Call Mike — (617) 678-6446</a>
+
+  <!-- ── GHL booking widget loader ── -->
+  <script src="https://link.msgsndr.com/js/form_embed.js" defer></script>
+  <script src="/js/estimate-queue.js"></script>
+
+  <script>
+    /* ── Phone Call conversion (every tel: tap) — inline handler, GHL-safe ── */
+    function firePhoneConversion(){
+      gtag('event', 'conversion', {
+        'send_to': 'AW-16742219835/xcCUCKrE97scELuAqK8-',
+        'value': 30.0,
+        'currency': 'USD'
+      });
+      return true;
+    }
+
+    /* ── Estimator hand-off: banner, ballpark, and prefill the calendar (data stays in this
+         browser via sessionStorage; never in our page URL). ── */
+    (function(){
+      var d = null;
+      try { d = JSON.parse(sessionStorage.getItem('bmb_estimate') || 'null'); } catch(e){}
+      var f = document.getElementById('Etmy63E6UqSrqYIvahIN_1734300000000');
+      var q = new URLSearchParams();
+      if (d) {
+        if (d.email) { document.getElementById('dm-email').textContent = d.email; document.getElementById('dm-sent').classList.remove('dm-hidden'); }
+        if (d.total) {
+          document.getElementById('dm-total').textContent = d.total;
+          document.getElementById('dm-size').textContent = d.sf ? 'for about ' + d.sf + ' sq ft (land and site work not included)' : '';
+          document.getElementById('dm-ball').classList.remove('dm-hidden');
+        }
+        if (d.first_name) q.set('first_name', d.first_name);
+        if (d.last_name) q.set('last_name', d.last_name);
+        if (d.email) q.set('email', d.email);
+        var full = ((d.first_name || '') + ' ' + (d.last_name || '')).trim();
+        if (full) { q.set('full_name', full); q.set('name', full); }
+        if (d.town) { q.set('city', d.town); q.set('state', 'MA'); }
+        if (d.phone) q.set('phone', '+1' + d.phone);
+        if (d.first_name || d.email) document.getElementById('dm-calsub').textContent = '30 minutes, no obligation. Your details are already filled in.';
+      }
+      q.set('utm_source', 'bmb-estimator');
+      var base = f.getAttribute('src');
+      f.setAttribute('src', base + (base.indexOf('?') > -1 ? '&' : '?') + q.toString());
+    })();
+
+    /* ── Forward gclid / utm into the calendar iframe URL so GHL stores attribution on the
+         booked contact (and so the booking-confirmed redirect can carry it onward). ──
+       The GHL widget reads URL query params and passes them into the booking payload. */
+    (function(){
+      var KEYS = ['gclid','gbraid','wbraid','utm_medium','utm_campaign','utm_term','utm_content'];  // utm_source is set to bmb-estimator above
+      var here = new URLSearchParams(location.search);
+      var fwd  = new URLSearchParams();
+      KEYS.forEach(function(k){
+        var v = here.get(k);
+        if (!v) { try { v = localStorage.getItem('bmb_'+k) || ''; } catch(e){ v=''; } }
+        else    { try { localStorage.setItem('bmb_'+k, v); } catch(e){} }
+        if (v) fwd.set(k, v);
+      });
+      var qs = fwd.toString();
+      if (qs) {
+        var iframe = document.getElementById('Etmy63E6UqSrqYIvahIN_1734300000000');
+        if (iframe) {
+          var base = iframe.getAttribute('src');
+          iframe.setAttribute('src', base + (base.indexOf('?') > -1 ? '&' : '?') + qs);
+        }
+      }
+    })();
+
+    /* ── Safety net: if the GHL widget fires a postMessage 'booked' event while still on
+         this embedded page (instead of redirecting), fire the Booked Consult conversion here.
+         The authoritative path is the /booking-confirmed/ redirect (set in the GHL calendar UI). */
+    window.addEventListener('message', function(e){
+      try {
+        var d = typeof e.data === 'string' ? e.data : JSON.stringify(e.data || '');
+        if (/appointment|booked|booking/i.test(d) && !window.__bmbBooked) {
+          window.__bmbBooked = true;
+          // Same gclid-keyed transaction_id as /booking-confirmed/ so Google dedupes the two
+          // proxy fire points (this postMessage path AND the redirect path) into ONE conversion.
+          var txn = '';
+          try {
+            txn = new URLSearchParams(location.search).get('gclid') || '';
+            if (!txn) txn = localStorage.getItem('bmb_gclid') || '';
+          } catch(err2){}
+          gtag('event', 'conversion', {
+            'send_to': 'AW-16742219835/EiYqCPbT9rscELuAqK8-',
+            'value': 300.0,
+            'currency': 'USD',
+            'transaction_id': txn || ('bmb_booked_' + Date.now())
+          });
+          gtag('event', 'schedule', { 'currency':'USD', 'value':300.0 });
+        }
+      } catch(err){}
+    }, false);
+  </script>
+</body>
+</html>
