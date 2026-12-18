@@ -17,7 +17,7 @@ Words and phrases BMB uses (and the ones it never uses).
 - "keep $200,000–$300,000 of your own money"
 
 ## Canonical numbers (never improvise alternates)
-$250/sq ft (BMB) · $400–$600/sq ft (stick-built locally) · 8–12 weeks vs 12–15 months · ~$2,500 custom plans vs $20K–$30K architect · 900 sq ft & under (ADUs) · 21 five-star reviews · BuildZoom 101, top 12% of 139,240 MA contractors · 8 consultation slots/month · 60-minute free consultation
+$250/sq ft (BMB) · $400–$600/sq ft (stick-built locally) · 8–12 weeks vs 12–15 months · ~$2,500 custom plans vs $20K–$30K architect · 900 sq ft & under (ADUs) · 21 five-star reviews · BuildZoom 101, top 12% of 139,240 MA contractors · 8 consultation slots/month · 30-minute free consultation
 (Note: the GBP kit description uses "$300/sq ft / 20–30% less" from an earlier draft — the website canon is $250/sq ft / ~25% less. Use $250 unless Mike updates pricing; flag mismatches, don't average them.)
 
 ## Homeowner words (their language, use in hooks)
