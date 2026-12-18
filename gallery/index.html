@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/js/bmb-pixel.js" async></script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GW5Z0VVDEC"></script>
   <script>
@@ -1348,6 +1349,7 @@
       .filter-tab { padding: 18px 18px; font-size: 10px; }
     }
   </style>
+  <link rel="stylesheet" href="/bmb-nav.css">
 </head>
 <body>
 
@@ -1363,46 +1365,73 @@
       </div>
     </a>
     <ul class="nav-links">
-      <li><a href="/#what-is">What Is Modular</a></li>
-      <li><a href="/#advantages">Why BMB</a></li>
-      <li><a href="/process/">Process</a></li>
-      <li><a href="/why-modular/">Why Modular</a></li>
-      <li><a href="/pricing/">Pricing</a></li>
-    <li><a href="/adu/">ADUs</a></li>
-      <li class="has-dropdown">
-        <a href="#" aria-haspopup="true" aria-expanded="false">Service Areas</a>
-        <div class="nav-dropdown" role="menu">
-          <a href="/marshfield/" role="menuitem">Marshfield</a>
-          <a href="/scituate/" role="menuitem">Scituate</a>
-          <a href="/humarock/" role="menuitem">Humarock</a>
-          <a href="/duxbury/" role="menuitem">Duxbury</a>
-          <a href="/hanover/" role="menuitem">Hanover</a>
-          <a href="/pembroke/" role="menuitem">Pembroke</a>
-          <a href="/norwell/" role="menuitem">Norwell</a>
-        </div>
-      </li>
+    <li><a href="/">Home</a></li>
+    <li class="has-dropdown">
+      <a href="/why-modular/" aria-haspopup="true">Modular Homes</a>
+      <div class="nav-dropdown" role="menu">
+        <a href="/#what-is" role="menuitem">What Is Modular</a>
+        <a href="/why-modular/" role="menuitem">Why Modular</a>
+        <a href="/modular-vs-stick-built/" role="menuitem">Modular vs Stick-Built</a>
+        <a href="/adu/" role="menuitem">ADUs</a>
+        <a href="/financing/" role="menuitem">Financing</a>
+        <a href="/guides/" role="menuitem">Guides</a>
+      </div>
+    </li>
+    <li><a href="/pricing/">Pricing</a></li>
+    <li><a href="/process/">Process</a></li>
+    <li><a href="/gallery/" class="active" aria-current="page">Gallery</a></li>
+    <li><a href="/#stories">Reviews</a></li>
+    <li class="has-dropdown">
+      <a href="/marshfield/" aria-haspopup="true">Service Areas</a>
+      <div class="nav-dropdown" role="menu">
+        <a href="/marshfield/" role="menuitem">Marshfield</a>
+        <a href="/scituate/" role="menuitem">Scituate</a>
+        <a href="/humarock/" role="menuitem">Humarock</a>
+        <a href="/duxbury/" role="menuitem">Duxbury</a>
+        <a href="/hanover/" role="menuitem">Hanover</a>
+        <a href="/pembroke/" role="menuitem">Pembroke</a>
+        <a href="/norwell/" role="menuitem">Norwell</a>
+      </div>
+    </li>
   </ul>
-    <a href="/#consult" class="nav-cta">Begin Your Build</a>
-    <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+
+  <div class="nav-right">
+    <a href="tel:+16176786446" class="nav-phone">617-678-6446</a>
+    <a href="/#consult" class="nav-cta">Free Design Meeting</a>
+  </div>
+
+  <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span><span></span>
     </button>
-  </nav>
+</nav>
   <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
-    <a href="/#what-is">What Is Modular</a>
-    <a href="/#advantages">Why BMB</a>
-    <a href="/process/">Our Process</a>
-    <a href="/why-modular/">Why Modular</a>
-    <a href="/pricing/">Pricing</a>
-  <a href="/adu/">ADUs</a>
-    <div class="mobile-section-label">Service Areas</div>
-    <a href="/marshfield/" class="mobile-town-link">Marshfield</a>
-    <a href="/scituate/" class="mobile-town-link">Scituate</a>
-    <a href="/duxbury/" class="mobile-town-link">Duxbury</a>
-    <a href="/hanover/" class="mobile-town-link">Hanover</a>
-    <a href="/pembroke/" class="mobile-town-link">Pembroke</a>
-    <a href="/norwell/" class="mobile-town-link">Norwell</a>
-      <a href="/#consult" class="mobile-cta">Begin Your Build →</a>
-  </nav>
+  <a href="/">Home</a>
+  <a href="/pricing/">Pricing</a>
+  <div class="mm-label">Modular Homes</div>
+  <div class="mm-group">
+    <a href="/#what-is" class="mm-sub">What Is Modular</a>
+    <a href="/why-modular/" class="mm-sub">Why Modular</a>
+    <a href="/modular-vs-stick-built/" class="mm-sub">Modular vs Stick-Built</a>
+    <a href="/adu/" class="mm-sub">ADUs</a>
+    <a href="/financing/" class="mm-sub">Financing</a>
+    <a href="/guides/" class="mm-sub">Guides</a>
+  </div>
+  <a href="/process/">Process</a>
+  <a href="/gallery/">Gallery</a>
+  <a href="/#stories">Reviews</a>
+  <div class="mm-label">Service Areas</div>
+  <div class="mm-group">
+    <a href="/marshfield/" class="mm-sub">Marshfield</a>
+    <a href="/scituate/" class="mm-sub">Scituate</a>
+    <a href="/humarock/" class="mm-sub">Humarock</a>
+    <a href="/duxbury/" class="mm-sub">Duxbury</a>
+    <a href="/hanover/" class="mm-sub">Hanover</a>
+    <a href="/pembroke/" class="mm-sub">Pembroke</a>
+    <a href="/norwell/" class="mm-sub">Norwell</a>
+  </div>
+  <a href="tel:+16176786446" class="mm-call">Call 617-678-6446</a>
+  <a href="/#consult" class="mobile-cta">Free Design Meeting →</a>
+</nav>
 
   <!-- ═══════════════════════════════════════════
        HERO
